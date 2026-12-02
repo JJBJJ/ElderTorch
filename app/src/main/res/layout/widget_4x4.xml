@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 4×4 大尺寸：整块背景可点击，图标 + 大字状态 + 动作提示 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    android:background="@drawable/bg_widget_off">
+
+    <ImageView
+        android:id="@id/widget_icon"
+        android:layout_width="104dp"
+        android:layout_height="104dp"
+        android:src="@drawable/ic_torch_off"
+        android:background="@drawable/bg_widget_icon_halo"
+        android:padding="22dp"
+        android:importantForAccessibility="no" />
+
+    <TextView
+        android:id="@id/widget_state"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/widget_state_off"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:maxLines="1"
+        android:textColor="@color/off_text" />
+
+    <TextView
+        android:id="@id/widget_hint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/widget_hint_off"
+        android:textSize="20sp"
+        android:gravity="center"
+        android:maxLines="1"
+        android:textColor="@color/off_hint" />
+
+</LinearLayout>

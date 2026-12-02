@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="add_widget_4x4"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_widget"
+        android:shortcutShortLabel="@string/widget_add_4x4">
+        <intent
+            android:action="com.simple.torchlight.action.ADD_WIDGET_4X4"
+            android:targetPackage="com.simple.torchlight"
+            android:targetClass="com.simple.torchlight.WidgetShortcutActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="add_widget_4x6"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_widget"
+        android:shortcutShortLabel="@string/widget_add_4x6">
+        <intent
+            android:action="com.simple.torchlight.action.ADD_WIDGET_4X6"
+            android:targetPackage="com.simple.torchlight"
+            android:targetClass="com.simple.torchlight.WidgetShortcutActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="add_widget_manual"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_widget"
+        android:shortcutShortLabel="@string/widget_manual">
+        <intent
+            android:action="com.simple.torchlight.action.ADD_WIDGET_MANUAL"
+            android:targetPackage="com.simple.torchlight"
+            android:targetClass="com.simple.torchlight.WidgetShortcutActivity" />
+    </shortcut>
+</shortcuts>

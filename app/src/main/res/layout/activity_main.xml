@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#7F000000">
+
+    <include layout="@layout/mi_torch_static_effect" />
+
+    <FrameLayout
+        android:id="@+id/brightness_rail"
+        android:layout_width="@dimen/mi_seekbar_bg_width"
+        android:layout_height="@dimen/mi_seekbar_bg_height"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="@dimen/mi_seekbar_bg_margin_bottom"
+        android:importantForAccessibility="noHideDescendants"
+        android:layoutDirection="ltr"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:src="@drawable/mi_torch_rail"
+            android:contentDescription="@null" />
+
+        <View
+            android:id="@+id/brightness_fill"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="@dimen/mi_seekbar_margin"
+            android:background="@drawable/mi_torch_fill" />
+    </FrameLayout>
+
+    <com.simple.torchlight.VerticalBrightnessView
+        android:id="@+id/brightness_slider"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/mi_seekbar_touch_view_size"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginStart="@dimen/mi_seekbar_touch_view_margin_horizontal"
+        android:layout_marginEnd="@dimen/mi_seekbar_touch_view_margin_horizontal"
+        android:layout_marginBottom="@dimen/mi_seekbar_touch_view_margin_bottom"
+        android:contentDescription="@string/brightness_title"
+        android:focusable="true"
+        android:importantForAccessibility="yes"
+        android:visibility="gone" />
+
+    <ImageButton
+        android:id="@+id/main_button"
+        android:layout_width="@dimen/mi_switch_btn_size"
+        android:layout_height="@dimen/mi_switch_btn_size"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="@dimen/mi_switch_btn_margin_bottom_1"
+        android:background="@null"
+        android:contentDescription="@string/main_hint_off"
+        android:foreground="@drawable/mi_torch_switch_feedback"
+        android:hapticFeedbackEnabled="true"
+        android:padding="0dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/mi_torch_switch_state" />
+</FrameLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scale xmlns:android="http://schemas.android.com/apk/res/android"
+    android:scaleHeight="100%" android:scaleGravity="bottom">
+    <shape android:shape="rectangle">
+        <solid android:color="#DAFFFFFF" />
+        <corners android:radius="@dimen/mi_seekbar_radius" />
+    </shape>
+</scale>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 相机权限用于控制闪光灯。 -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- 旧版/部分厂商桌面识别的快捷方式权限；不替代桌面对小部件的确认。 -->
+    <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT" />
+
+    <!-- 声明为可选硬件：没有闪光灯的设备也能安装，应用内会给出明确提示 -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.any" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false" />
+
+    <application
+        android:name=".TorchApp"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+
+        <!-- 首次打开用于完成 CAMERA 运行时授权；之后完全靠桌面小组件操作 -->
+        <activity
+            android:name=".MainActivity"
+            android:theme="@style/TorchMainTheme"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity>
+
+        <activity
+            android:name=".WidgetShortcutActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:taskAffinity="com.simple.torchlight.widget_shortcut"
+            android:theme="@style/WidgetShortcutTheme" />
+
+        <!-- 2×2 标准尺寸小组件 -->
+        <receiver
+            android:name=".WidgetProvider2x2"
+            android:exported="true"
+            android:label="@string/widget_2x2_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_2x2" />
+        </receiver>
+
+        <!-- 4×2 横向大尺寸小组件 -->
+        <receiver
+            android:name=".WidgetProvider4x2"
+            android:exported="true"
+            android:label="@string/widget_4x2_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_4x2" />
+        </receiver>
+
+        <!-- 4×4 大尺寸小组件 -->
+        <receiver
+            android:name=".WidgetProvider4x4"
+            android:exported="true"
+            android:label="@string/widget_4x4_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_4x4" />
+        </receiver>
+
+        <!-- 4×6 大尺寸小组件 -->
+        <receiver
+            android:name=".WidgetProvider4x6"
+            android:exported="true"
+            android:label="@string/widget_4x6_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_4x6" />
+        </receiver>
+
+        <!-- 小组件点击统一走显式广播；exported=false，外部应用无法伪造点击 -->
+        <receiver
+            android:name=".WidgetClickReceiver"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 4×2 横向大尺寸：更大的图标与更大的字体，适合老年人 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_widget_off">
+
+    <ImageView
+        android:id="@id/widget_icon"
+        android:layout_width="@dimen/widget_icon_wide"
+        android:layout_height="@dimen/widget_icon_wide"
+        android:src="@drawable/ic_torch_off"
+        android:contentDescription="@string/app_name" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="16dp"
+        android:orientation="vertical"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@id/widget_state"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/widget_state_off"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:textColor="@color/off_text" />
+
+        <TextView
+            android:id="@id/widget_hint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/widget_hint_off"
+            android:textSize="17sp"
+            android:maxLines="1"
+            android:textColor="@color/off_hint" />
+    </LinearLayout>
+
+</LinearLayout>

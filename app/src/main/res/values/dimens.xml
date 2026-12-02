@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="mi_seekbar_bg_width">7dp</dimen>
+    <dimen name="mi_seekbar_bg_height">139dp</dimen>
+    <dimen name="mi_seekbar_bg_margin_bottom">226dp</dimen>
+    <dimen name="mi_seekbar_margin">1dp</dimen>
+    <dimen name="mi_seekbar_radius">3dp</dimen>
+    <dimen name="mi_seekbar_touch_view_size">310dp</dimen>
+    <dimen name="mi_seekbar_touch_view_margin_bottom">150dp</dimen>
+    <dimen name="mi_seekbar_touch_view_margin_horizontal">46dp</dimen>
+    <dimen name="mi_switch_btn_size">62dp</dimen>
+    <dimen name="mi_switch_btn_margin_bottom_1">87dp</dimen>
+    <dimen name="mi_no_seekbar_switch_btn_size">66dp</dimen>
+    <dimen name="mi_switch_btn_margin_bottom_2">151.5dp</dimen>
+    <dimen name="widget_icon_compact">46dp</dimen>
+    <dimen name="widget_icon_wide">64dp</dimen>
+</resources>

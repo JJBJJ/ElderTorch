@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 小组件 RemoteViews 中用到的固定 id -->
+    <item name="widget_root" type="id" />
+    <item name="widget_icon" type="id" />
+    <item name="widget_state" type="id" />
+    <item name="widget_hint" type="id" />
+</resources>

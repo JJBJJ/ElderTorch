@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">老人手电筒</string>
+
+    <string name="widget_2x2_label">手电筒 · 2×2</string>
+    <string name="widget_4x2_label">手电筒 · 4×2</string>
+    <string name="widget_4x4_label">手电筒 · 4×4</string>
+    <string name="widget_4x6_label">手电筒 · 4×6</string>
+    <string name="widget_2x2_desc">2×2 小组件，点一下开关手电筒</string>
+    <string name="widget_4x2_desc">4×2 大字体小组件，点一下开关手电筒</string>
+
+    <string name="widget_4x4_desc">4×4 大图标小部件，点一下开关手电筒</string>
+    <string name="widget_4x6_desc">4×6 大图标小部件，点一下开关手电筒</string>
+
+    <!-- 小组件文字：状态 + 明确的动作提示，不只靠颜色区分 -->
+    <string name="widget_state_on">已开启</string>
+    <string name="widget_state_off">已关闭</string>
+    <string name="widget_state_na">暂不可用</string>
+    <string name="widget_hint_on">点击关闭</string>
+    <string name="widget_hint_off">点击开启</string>
+    <string name="widget_hint_na">点击查看原因</string>
+
+    <!-- 主界面文字 -->
+    <string name="main_state_on">已开启</string>
+    <string name="main_state_off">已关闭</string>
+    <string name="main_state_na">暂不可用</string>
+    <string name="main_hint_on">点击关闭手电筒</string>
+    <string name="main_hint_off">点击开启手电筒</string>
+    <string name="main_hint_na">点击处理</string>
+    <string name="widget_add_4x4">添加 4×4 小部件</string>
+    <string name="widget_add_4x6">添加 4×6 小部件</string>
+    <string name="widget_manual_title">手动添加小部件</string>
+    <string name="widget_manual">手动添加</string>
+    <string name="widget_open_home">返回桌面</string>
+    <string name="widget_request_sent">添加请求已发送，请在桌面弹窗中确认。如果没有弹窗，请选择「手动添加」。</string>
+    <string name="widget_manual_open_picker">长按桌面空白处，点击「小部件」。</string>
+    <string name="widget_manual_android_picker">如果看到「安卓小部件」，点进去。</string>
+    <string name="widget_manual_place_widget">找到「手电筒」，选择 2×2、4×2、4×4 或 4×6，再拖到桌面空位。</string>
+
+    <!-- 异常提示 -->
+    <string name="msg_no_flash">本机不支持闪光灯</string>
+    <string name="msg_need_permission">请先打开应用，允许「相机」权限</string>
+    <string name="msg_permission_granted">权限已开启，可以用桌面小组件了</string>
+    <string name="msg_camera_in_use">摄像头被其他应用占用，请关闭相机后重试</string>
+    <string name="msg_camera_busy">摄像头资源紧张，请稍后重试</string>
+    <string name="msg_camera_disabled">摄像头已被系统禁用</string>
+    <string name="msg_camera_disconnected">摄像头连接已断开，请重试</string>
+    <string name="msg_camera_error">摄像头暂时不可用，请重试</string>
+    <string name="msg_torch_unavailable">闪光灯暂时不可用（可能被系统保护关闭）</string>
+    <string name="widget_manual_number_1" translatable="false">1</string>
+    <string name="widget_manual_number_2" translatable="false">2</string>
+    <string name="widget_manual_number_3" translatable="false">3</string>
+    <string name="brightness_title">亮度</string>
+    <string name="msg_brightness_failed">暂时无法调光，请稍后重试</string>
+</resources>
